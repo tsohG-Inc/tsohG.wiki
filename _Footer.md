@@ -1,1 +1,1 @@
-tsohG Wiki is a subsidiary of tsohG Inc. Usage or resharing of content in tsohG Wiki without permission from tsohG is prohibited.
+© 2020 tsohG Inc. All rights reserved.
